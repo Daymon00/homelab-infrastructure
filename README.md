@@ -8,13 +8,13 @@ This repo documents my homelab: the services I run, how they are set up, and wha
 | --- | --- |
 | Virtualization | Proxmox VE |
 | Servers | Windows Server with an Active Directory domain controller, Ubuntu Server |
-| Containers | Docker and Docker Compose, managed with Portainer |
-| Monitoring | Grafana, Prometheus, Uptime Kuma |
+| Containers | Docker and Docker Compose, managed with Dockhand |
+| Monitoring | Beszel for server metrics, Uptime Kuma for uptime, Dozzle for container logs |
 | Security | Wazuh |
-| DNS filtering | Pi-hole |
+| Network | Pi-hole for DNS filtering, NetBox for network documentation |
 | Remote access | Tailscale, RustDesk |
 | Backups | Borg and rclone to Backblaze B2, used for Nextcloud |
-| Media | Jellyfin |
+| Other services | Homepage dashboard, SearXNG private search, Jellyfin |
 
 ## Setup
 
